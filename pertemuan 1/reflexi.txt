@@ -1,0 +1,5 @@
+Setelah melihat banyaknya komponen yang berulang dalam satu halaman Instagram,
+membangun website seperti ini hanya dengan menggunakan document.querySelector() dan 
+innerHTML akan menjadi sangat sulit dan tidak efisien. 
+Setiap perubahan kecil harus dilakukan di banyak bagian kode, 
+sehingga rawan kesalahan dan sulit dirawat.
